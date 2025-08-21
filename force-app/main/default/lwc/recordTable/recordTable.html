@@ -1,0 +1,21 @@
+<template>
+    <div class="background .slds-size_1-of-1 slds-p-around_medium">
+        <template if:false={objectName}>
+            <div class="slds-text-align_center no-record-text">Select Records To Display Here...</div>
+        </template>
+
+        <template if:true={objectName}>
+            <div class="slds-text-align_center no-record-text">Here Is Your {objectName} Records</div>
+            <div class="datatableDiv">
+                <lightning-datatable
+                        key-field="id"
+                        data={dataSet}
+                        columns={columns}
+                        show-row-number-column
+                        hide-checkbox-column>
+                </lightning-datatable>
+            </div>
+        </template>
+        
+    </div>
+</template>

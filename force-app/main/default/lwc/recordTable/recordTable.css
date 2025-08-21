@@ -1,0 +1,12 @@
+.background {
+    background-color: white;
+    height: 40rem;
+}
+.no-record-text{
+    font-size: 30px;
+}
+.datatableDiv{
+    max-height: 90%;
+    overflow-y: auto;
+    overflow-x: auto;
+}
